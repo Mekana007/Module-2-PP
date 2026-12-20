@@ -12,8 +12,23 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+```python
+def result(a, b):
+    print(a % b)
+
+a = int(input())
+b = int(input())
+result(a, b)
+```
 
 ## Output
 
+```
+17
+5
+2
+```
+
 ## Result
+
+Thus, the Python program to calculate the modulo of two integers using a user-defined function was executed successfully.
